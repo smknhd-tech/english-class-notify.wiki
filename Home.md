@@ -1,1 +1,1 @@
-Welcome to the kazy-english-class-notify wiki!
+Welcome to the english-class-notify wiki!
